@@ -1,0 +1,12 @@
+run = "npm run start"
+
+[nix]
+channel = "stable-23_11"
+
+[[ports]]
+localPort = 4000
+externalPort = 4000
+
+[[ports]]
+localPort = 4200
+externalPort = 80
